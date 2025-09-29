@@ -35,7 +35,7 @@ public class FinancialCalculator {
     // Monthly Payment (M) = P * [ i * (1 + i)^n ] / [ (1 + i)^n - 1 ]
     // where i = (annual rate)/12, n = 12 * years
     // Total Interest = M*n - P
-    private static void mortgage(Scanner sc) {
+    public static void mortgage(Scanner sc) {
         System.out.println("\n--- Mortgage Calculator ---");
         System.out.print("Principal amount (loan): ");
         double P = safeDouble(sc);
@@ -67,7 +67,7 @@ public class FinancialCalculator {
     // ---------- Calculator 2: CD Future Value (daily compounding) ----------
     // FV = P * (1 + r/365)^(365 * t)
     // Total Interest Earned = FV - P
-    private static void futureValueCD(Scanner sc) {
+    public static void futureValueCD(Scanner sc) {
         System.out.println("\n--- CD Future Value (Daily Compounding) ---");
         System.out.print("Deposit amount: ");
         double P = safeDouble(sc);
@@ -90,7 +90,7 @@ public class FinancialCalculator {
     // ---------- Calculator 3: Present Value of an Ordinary Annuity ----------
     // PV = PMT * [1 - (1 + i)^(-n)] / i
     // where i = (annual rate)/12, n = 12 * years
-    private static void presentValueAnnuity(Scanner sc) {
+    public static void presentValueAnnuity(Scanner sc) {
         System.out.println("\n--- Present Value of an Ordinary Annuity ---");
         System.out.print("Monthly payout (PMT): ");
         double PMT = safeDouble(sc);
@@ -116,7 +116,7 @@ public class FinancialCalculator {
     }
 
     // ---------- Safe input helpers (beginner-friendly) ----------
-    private static int safeInt(Scanner sc) {
+    public static int safeInt(Scanner sc) {
         while (!sc.hasNextInt()) {
             System.out.print("Please enter a whole number: ");
             sc.next();
@@ -124,7 +124,7 @@ public class FinancialCalculator {
         return sc.nextInt();
     }
 
-    private static double safeDouble(Scanner sc) {
+    public static double safeDouble(Scanner sc) {
         while (!sc.hasNextDouble()) {
             System.out.print("Please enter a number: ");
             sc.next();
